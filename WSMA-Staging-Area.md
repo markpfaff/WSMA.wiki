@@ -15,7 +15,7 @@ _Andy Davis_ - web designer, niefeng1010 @ gmail.com
 _Anna Atiagina_ - web designer, atiagina @ gmail.com   
 _Tracey Talevich_ - web designer, traceytalevich @ gmail.com  
 
-* Client Interview
+* [Client Interview](https://github.com/markpfaff/WSMA/wiki/WSMA-Client-Interview)
 * Project Proposal
 * Project Schedule
 * Development Staging Server
