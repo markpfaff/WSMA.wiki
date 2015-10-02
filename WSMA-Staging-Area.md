@@ -16,7 +16,7 @@ _Anna Atiagina_ - web designer, atiagina @ gmail.com
 _Tracey Talevich_ - web designer, traceytalevich @ gmail.com  
 
 * [Client Interview](https://github.com/markpfaff/WSMA/wiki/WSMA-Client-Interview)
-* Project Proposal
+* [Project Proposal](https://github.com/markpfaff/WSMA/wiki/Project-Proposal)
 * Project Schedule
 * Development Staging Server
 * Information Architecture
