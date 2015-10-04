@@ -3,25 +3,24 @@
 (Calendar)
 
 Week 1: (9/28-10/02) Due: 
-*Client Interview
+Client Interview
 
 Week 2: (10/05-10/09) Due: 
-*Client Staging Area 
-*Development Staging Server
-*Project Proposal 
-*Project Schedule
+Development Staging Server
+Project Proposal 
+Project Schedule
 
 Week 3: (10/12-10/16) Due:
-*Information Architecture
-*Setup Wordpress and Github
+Information Architecture
+Setup Wordpress and Github
 
 Week 4: (10/19-10/23) (Lab):
-*Content Layout (wireframes)
-*Create Wordpress Content and Menu System
+Content Layout (wireframes)
+Create Wordpress Content and Menu System
 
 Week 5: (10/26-10/30) Due:
 Content Layout (wireframes)
-Create Wordpress Content and Menu Syarem
+Create Wordpress Content and Menu System
 
 
 
