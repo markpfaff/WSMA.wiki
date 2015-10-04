@@ -17,7 +17,7 @@ _Tracey Talevich_ - web designer, traceytalevich @ gmail.com
 
 * [Client Interview](https://github.com/markpfaff/WSMA/wiki/WSMA-Client-Interview)
 * [Project Proposal](https://github.com/markpfaff/WSMA/wiki/Project-Proposal)
-* Project Schedule
+* [Project Schedule](https://github.com/markpfaff/WSMA/wiki/Project-Schedule)
 * Development Staging Server
 * Information Architecture
 * Desktop Wireframes (Updated 7.27.15)
