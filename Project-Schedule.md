@@ -9,7 +9,18 @@ Development Staging Server
 Project Proposal 
 Project Schedule
 
-Week 3 (10/12-10/16) Due:
+Week 3: (10/12-10/16) Due:
 Information Architecture
 Setup Wordpress and Github
+
+Week 4: (10/19-10/23) (Lab):
+Content Layout (wireframes)
+Create Wordpress Content and Menu System
+
+Week 5: (10/26-10/30) Due:
+Content Layout (wireframes)
+Create Wordpress Content and Menu Syarem
+
+
+
 
