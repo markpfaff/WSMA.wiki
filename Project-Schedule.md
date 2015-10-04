@@ -2,10 +2,10 @@
 ##  Website Redesign Staging Area
 (Calendar)
 
-**Week 1: (9/28-10/02) Due: **
+**Week 1: (9/28-10/02) Due:**
 Client Interview
 
-**Week 2: (10/05-10/09) Due: **
+**Week 2: (10/05-10/09) Due:**
 Development Staging Server
 Project Proposal 
 Project Schedule
@@ -32,6 +32,20 @@ Visual Design Studies
 Design Specifications and Visual Assets
 Templates and Prototype Theme Creation
 
+**Week 8: (11/16-11/20) Lab:**
+Visual Design Implementation and Development
+
+**Week 9: (11/23-11/27) Due:**
+Visual Design Implementation and Development
+
+**Week 10: (11/30-12/04) Lab:**
+Work on Wordpress Integration of final website
+
+**Week 11: (12/07-12/11) Lab:**
+Work on Wordpress Integration of Final website
+
+**Finals Week (12/14-12/18):**
+Final Presentation 
 
 
 
