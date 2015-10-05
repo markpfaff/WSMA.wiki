@@ -1,6 +1,7 @@
 # ![WSMA Logo](http://home.westsidemusicacademy.com/wp-content/uploads/2013/11/logo.jpg) West Side Music Academy  
 ##  Website Redesign Staging Area
-(Calendar)
+
+# Schedule
 
 **Week 1: (9/28-10/02) Due:**
 * Client Interview
