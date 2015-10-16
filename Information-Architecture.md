@@ -1,6 +1,6 @@
 ### Information Architecture Sitemap:
 
-[![Picture of Info Arch Sitemap](http://i62.tinypic.com/34fb6rl.png)](https://drive.google.com/file/d/0Bx-xg_g31sDbLUdZS096djZfYlk/view?usp=sharing)
+[![Picture of Info Arch Sitemap](http://i62.tinypic.com/34fb6rl.png)](https://drive.google.com/file/d/0Bx-xg_g31sDbczllRWF1Q0VYWXM/view?usp=sharing)
 
 ### Information Architecture Documentation:
 
