@@ -1,5 +1,3 @@
-# Information Architecture
-
 
 ![Picture of Info Arch Sitemap](http://i62.tinypic.com/34fb6rl.png)
 
