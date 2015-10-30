@@ -3,10 +3,10 @@
 
 Desktop - Home
 ![Desktop - Home](http://atiagina.com/images/desktop_home.jpg)
-[Download](https://drive.google.com/open?id=0BwlXfq_29wrHaFlzLXJxT0Z6T1U)
+[Download Home Page](https://drive.google.com/open?id=0BwlXfq_29wrHaFlzLXJxT0Z6T1U)
 
 ![Desktop - Getaway](http://atiagina.com/images/desktop_gateway.jpg)
-[Download](https://drive.google.com/open?id=0BwlXfq_29wrHbDNPSEtJOHlHNTg)
+[Download Getaway Page](https://drive.google.com/open?id=0BwlXfq_29wrHbDNPSEtJOHlHNTg)
 
 ![Desktop - Destination](http://atiagina.com/images/desktop_destination.jpg)
-[Download](https://drive.google.com/open?id=0BwlXfq_29wrHYUY2MElleUdjTG8)
+[Download Destination Page](https://drive.google.com/open?id=0BwlXfq_29wrHYUY2MElleUdjTG8)
