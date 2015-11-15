@@ -22,6 +22,6 @@ _Tracey Talevich_ - web designer, traceytalevich @ gmail.com
 * [Information Architecture](https://github.com/markpfaff/WSMA/wiki/Information-Architecture)
 * [Desktop Wireframes (Updated 7.27.15)](https://github.com/markpfaff/WSMA/wiki/Desktop-Wireframes)
 * [Mobile Wireframes](https://github.com/markpfaff/WSMA/wiki/Mobile-Wireframes)
-* Visual Design
+* [Visual Design](https://github.com/markpfaff/WSMA/wiki/Visual-Designs)
 * Visual Design Specifications
 * Final Website & Handoff  
