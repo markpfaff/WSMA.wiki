@@ -1,1 +1,1 @@
-[Final WSMA Site](http://home.westsidemusicacademy.com/2015)
+[Final Site](http://home.westsidemusicacademy.com/2015)
