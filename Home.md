@@ -24,4 +24,4 @@ _Tracey Talevich_ - web designer, traceytalevich @ gmail.com
 * [Mobile Wireframes](https://github.com/markpfaff/WSMA/wiki/Mobile-Wireframes)
 * [Visual Design](https://github.com/markpfaff/WSMA/wiki/Visual-Designs)
 * [Visual Design Specifications](https://github.com/markpfaff/WSMA/wiki/Visual-Design-Specifications)
-* [Final Website & Handoff](http://home.westsidemusicacademy.com/2015)
+* [Final Website & Handoff](https://github.com/markpfaff/WSMA/wiki/Final-Site-&-Handoff-Packet)
