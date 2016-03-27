@@ -6,7 +6,7 @@ _Name:_ Chris and Cami MacDonald
 _Organization:_ West Side Music Academy  
 _Website:_ www.westsidemusicacademy.com  
 _eMail:_ westsidechris@gmail.com  
-_Phone:_ 2069372343
+
 
 **TEAM**  
 
